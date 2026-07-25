@@ -8,8 +8,9 @@ void displayBoard(char board[SIZE][SIZE])//display the board
     {
         for(int j = 0; j < SIZE; j++)
         {
-            cout<<board[i][j]<<" "; // printing
+            cout<<board[i][j]<<"   "; // printing
         }
+        cout<<endl;
         cout<<endl;
     }
 }
